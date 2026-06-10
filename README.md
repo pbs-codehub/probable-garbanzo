@@ -1,2 +1,2 @@
 # probable-garbanzo
-Repo to access custom build icons.
+Repo to access my custom build icons.
